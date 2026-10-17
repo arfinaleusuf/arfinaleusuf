@@ -267,14 +267,34 @@ export const projectsData = [
       "A full-featured courier service web platform for Bangladesh, enabling parcel tracking, delivery management, and service booking with a clean responsive UI.",
     longDescription:
       "A comprehensive courier service web application designed for the Bangladeshi market. Features include parcel booking, real-time tracking, delivery zone management, and an intuitive dashboard — built with modern web technologies for fast, accessible performance.",
-    tags: ["HTML5", "Tailwind CSS", "DaisyUi","Responsive Design", "JavaScript", "React","fastAPI", "JWT Authentication"],
-    liveUrl: "https://sensational-stroopwafel-7684cb.netlify.app/",
+    tags: ["HTML5", "Tailwind CSS", "DaisyUi", "Responsive Design", "JavaScript", "React", "fastAPI", "JWT Authentication"],
+    liveUrl: "https://sendbd.netlify.app/",
     githubUrl: "https://github.com/arfinaleusuf/SendBD-Frontend",
     highlights: [
       "Parcel booking and delivery tracking interface",
       "Responsive layout for mobile and desktop users",
       "Clean, accessible UI with fast page load",
       "Deployed on Netlify with continuous delivery",
+    ],
+  },
+  {
+    id: "BakingBliss",
+    title: "Baking Bliss",
+    category: "Web Applications",
+    featured: true,
+    image: "/image/bakingbliss.png",
+    description:
+      "An online bakery and custom cake ordering platform designed for seamless product browsing, custom flavor selections, and easy checkout.",
+    longDescription:
+      "A modern e-commerce web application for a boutique bakery. Customers can explore seasonal bakery items, customize cake designs and flavors, place orders with delivery scheduling, and track order status through a warm, responsive, and appetizing interface.",
+    tags: ["HTML5", "Tailwind CSS", "DaisyUI", "Responsive Design", "JavaScript", "React", "Node.js", "Express", "REST API"],
+    liveUrl: "https://bakingbliss0.netlify.app/",
+    githubUrl: "https://github.com/arfinaleusuf/bakingbliss-frontend",
+    highlights: [
+      "Interactive catalog with category filtering and custom order forms",
+      "Cart management and dynamic order summary calculation",
+      "Mobile-first, warm aesthetic built with Tailwind CSS and DaisyUI",
+      "Continuous integration and deployment via Netlify",
     ],
   },
   {
@@ -287,7 +307,7 @@ export const projectsData = [
       "A full-featured library management platform to track book inventories, manage member borrowings, and streamline daily circulation workflows.",
     longDescription:
       "An intuitive web application designed to simplify book cataloging and member interactions. Features include dynamic book search and filtering, real-time issue and return tracking, overdue fine calculation, and an administrative dashboard for inventory monitoring across devices.",
-    tags: ["HTML5", "Tailwind CSS", "DaisyUi","Responsive Design", "JavaScript", "React","fastAPI", "JWT Authentication"],
+    tags: ["HTML5", "Tailwind CSS", "DaisyUi", "Responsive Design", "JavaScript", "React", "fastAPI", "JWT Authentication"],
     liveUrl: "https://library-management-arfin.netlify.app/",
     githubUrl: "https://github.com/arfinaleusuf/library-management-system",
     highlights: [
