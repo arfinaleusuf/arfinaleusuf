@@ -298,6 +298,31 @@ export const projectsData = [
     ],
   },
   {
+    id: "School Website",
+    title: "Bangladesh School",
+    category: "Web Applications",
+    featured: true,
+    image: "/image/BangladeshSchool.png",
+    description:
+      "Manage students, teachers, attendance, examination results, class routines, and school notices — all in one place. Our digital platform makes school management simple, transparent, and efficient.",
+    longDescription:
+      "Our School Management System is a modern digital platform designed to make education management easier, smarter, and more efficient. We aim to connect students, teachers, parents, and administrators through a unified platform.",
+     tags: ["React","JavaScript","Tailwind CSS","DaisyUI","Python","FastAPI","SQLAlchemy","REST API","PostgreSQL",],
+  liveUrl: "https://bangladeshschool.netlify.app/",
+  githubUrl:
+    "https://github.com/arfinaleusuf/School-Management-Project-Frontend",
+  highlights: [
+    "Student and teacher profile management",
+    "Daily attendance tracking and attendance history",
+    "Examination result and academic performance management",
+    "Class, subject, and routine management",
+    "School notices and announcements",
+    "Role-based access for admins, teachers, students, and guardians",
+    "Guardian portal to monitor student information and progress",
+    "Responsive and user-friendly dashboard for easy school management",
+  ],
+  },
+  {
     id: "library-management-system",
     title: "Library Management System",
     category: "Web Applications",
